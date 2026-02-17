@@ -1,0 +1,68 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Page background */
+
+body {
+    background: #f4f6f8;
+}
+
+
+/* Navbar styling */
+
+nav {
+    background-color: #1e293b;
+    padding: 15px 30px;
+    display: flex;
+    gap: 25px;
+}
+
+
+/* Links */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+
+/* Hover effect */
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* Page container */
+
+.page {
+    text-align: center;
+    margin-top: 60px;
+}
+
+
+/* Page heading */
+
+.page h1 {
+    font-size: 40px;
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+
+/* Paragraph text */
+
+.page p {
+    font-size: 18px;
+    color: #475569;
+}
